@@ -1,0 +1,7 @@
+# Mesures réelles : ne jamais publier
+donnees/etat.json
+donnees/historique.jsonl
+donnees/brut/
+donnees/*.log
+donnees/*.tmp
+__pycache__/

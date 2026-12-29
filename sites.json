@@ -1,0 +1,34 @@
+{
+  "_aide": "Inventaire des stations CORS. 'ip' = passerelle LAN du routeur (joignable via le VPN). 'forfait_go' = volume du forfait data mensuel de la SIM, 'renouvellement' = jour du mois où le forfait repart à zéro. Mettre 'actif': false pour une station pas encore installée.",
+  "seuils": {
+    "latence_ms_alerte": 800,
+    "data_restante_pct_alerte": 20,
+    "batterie_v_alerte": 11.8,
+    "batterie_v_critique": 11.2
+  },
+  "sites": [
+    {"code": "DORI", "nom": "Dori",        "ip": "192.168.181.1", "routeur": "inconnu", "vpn": "GRE Tunnel1",  "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "MANG", "nom": "Manga",       "ip": "192.168.182.1", "routeur": "Digi",    "vpn": "VPN_MANG",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "BOBO", "nom": "Bobo-Dioulasso","ip": "192.168.183.1","routeur": "inconnu","vpn": "VPN",          "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "DEDG", "nom": "Dédougou",    "ip": "192.168.184.1", "routeur": "Digi",    "vpn": "VPN_DEDG",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "DIAP", "nom": "Diapaga",     "ip": "192.168.185.1", "routeur": "inconnu", "vpn": "GRE Tunnel5",  "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "GAOA", "nom": "Gaoua",       "ip": "192.168.186.1", "routeur": "Digi",    "vpn": "VPN_GAOA",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "FADA", "nom": "Fada N'Gourma","ip": "192.168.187.1","routeur": "Digi",    "vpn": "VPN_FADA",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "OHGY", "nom": "Ouahigouya",  "ip": "192.168.188.1", "routeur": "Digi",    "vpn": "VPN_OHGY",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "BF01", "nom": "Ouagadougou (BF01)","ip": "192.168.189.1","routeur": "inconnu","vpn": "VPN_BF01", "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "KBRI", "nom": "Koubri",      "ip": "192.168.191.1", "routeur": "Digi",    "vpn": "GRE Tunnel11", "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "TGDA", "nom": "TGDA (à confirmer)","ip": "192.168.192.1","routeur": "inconnu","vpn": "GRE Tunnel12","forfait_go": 30, "renouvellement": 1, "actif": false},
+    {"code": "DPGO", "nom": "DPGO (à confirmer)","ip": "192.168.193.1","routeur": "inconnu","vpn": "GRE Tunnel13","forfait_go": 30, "renouvellement": 1, "actif": false},
+    {"code": "BAMA", "nom": "Bama",        "ip": "192.168.194.1", "routeur": "RUT956",  "vpn": "VPN_BAMA",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "KUDU", "nom": "Koudougou",   "ip": "192.168.195.1", "routeur": "inconnu", "vpn": "VPN_KUDU",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "BORO", "nom": "Boromo",      "ip": "192.168.196.1", "routeur": "RUT956",  "vpn": "VPN_BORO",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "IGB1", "nom": "IGB1",        "ip": "192.168.197.1", "routeur": "RUT956",  "vpn": "VPN_IGB1",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "BANF", "nom": "Banfora",     "ip": "192.168.198.1", "routeur": "RUT956",  "vpn": "VPN_BANF",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "DIEB", "nom": "Diébougou",   "ip": "192.168.199.1", "routeur": "RUT956",  "vpn": "VPN_DIEB",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "SAPO", "nom": "Sapouy",      "ip": "192.168.200.1", "routeur": "RUT956",  "vpn": "VPN_SAPO",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "YAKO", "nom": "Yako",        "ip": "192.168.201.1", "routeur": "RUT956",  "vpn": "VPN_YAKO",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "KAYA", "nom": "Kaya",        "ip": "192.168.202.1", "routeur": "RUT956",  "vpn": "VPN_KAYA",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "POUY", "nom": "Pouytenga",   "ip": "192.168.203.1", "routeur": "RUT956",  "vpn": "VPN_POUY",     "forfait_go": 30, "renouvellement": 1, "actif": true},
+    {"code": "TENK", "nom": "Tenkodogo",   "ip": "192.168.204.1", "routeur": "RUT956",  "vpn": "VPN_TENK",     "forfait_go": 30, "renouvellement": 1, "actif": true}
+  ]
+}

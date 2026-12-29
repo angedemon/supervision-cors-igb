@@ -1,0 +1,4 @@
+{
+  "_aide": "Valeurs relevées à la main, utilisées quand le routeur ne les fournit pas (Digi, ou API RUT956 non configurée). Une entrée par code de site (voir sites.json). Clés possibles : data_mois_go (conso du mois en Go), data_restante_go (solde relevé par USSD/SMS), batterie_v (tension batterie en V), secteur (true = alimentation présente, false = sur batterie), operateur, releve_le (date du relevé). Copiez le modèle ci-dessous en remplaçant _modele par le code du site, par ex. \"MANG\".",
+  "_modele": {"data_restante_go": 12.4, "data_mois_go": 9.8, "batterie_v": 12.6, "secteur": true, "operateur": "Orange BF", "releve_le": "2026-12-28"}
+}
